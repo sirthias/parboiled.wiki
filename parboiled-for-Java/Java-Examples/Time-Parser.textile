@@ -1,4 +1,3 @@
-This example lives in the package "org.parboiled.examples.time":http://github.com/sirthias/parboiled/tree/develop/examples-java/src/main/java/org/parboiled/examples/time/ and is a simple demo of a parser for time specifications in various, very relaxed formats.
+This example lives in the package "org.parboiled.examples.time":https://github.com/sirthias/parboiled/tree/master/examples-java/src/main/java/org/parboiled/examples/time and is a simple demo of a parser for time specifications in various, very relaxed formats.
 
 This examples demonstrates how _parboiled_ can be used for tasks that would otherwise often be solved with regular expressions. Even though this _parboiled_ parser description is not the shortest in terms of lines of code it certainly is very readable and therefore easily maintained, enhanced, etc.
-
