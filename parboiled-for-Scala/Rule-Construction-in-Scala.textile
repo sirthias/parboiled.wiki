@@ -19,7 +19,7 @@ bq. Expression ← 'a' Expression* 'b'
 The _parboiled for Scala_ parser for this language would look like this:
 
 bc. class ABExpressionParser extends Parser {
-    def Expression = rule { "a" ~ zeroOrMore(Expression) ~ "b") }
+    def Expression = rule { "a" ~ zeroOrMore(Expression) ~ "b" }
 }
 
 At first this might look like resulting in an infinite recursion. However, the "rule" method prevents infinite recursions by inserting caching code and proxy objects where required.
