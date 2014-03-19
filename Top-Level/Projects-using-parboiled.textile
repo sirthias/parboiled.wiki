@@ -8,5 +8,6 @@ Projects reportedly using parboiled:
 * "JLESS":https://github.com/jryans/jless, a Java implementation of the LESS CSS framework
 * "Jtacl":https://listes.cru.fr/wiki/jtacl/, a tool to test access-lists and firewall rules in network equipments
 * "Handlebars.java":https://github.com/jknack/handlebars.java, Logic-less and semantic templates with Java
+* "Jtwig":https://github.com/lyncode/jtwig, a modern template engine designed for web development
 
 Let me know if you'd like to include your project in or remove it from this page.
