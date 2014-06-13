@@ -8,6 +8,6 @@ Once you have SBT installed follow these steps for building _parboiled_ yourself
   * A specific version, choose a tagged version of the repository from the [Downloads](http://github.com/sirthias/parboiled/downloads) page
 * `cd` into the repository directory and run `sbt update`, SBT should download all required dependencies
 * run `sbt test` to build all sources and run all tests
-* run `sbt package-all` for building all distribution artifacts
+* run `sbt package` for building all distribution artifacts
 * Find the respective artifact(s) in the modules /target directories
 
