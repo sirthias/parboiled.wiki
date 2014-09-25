@@ -40,7 +40,7 @@ p. As you can see, the rule description from above translates directly into read
 
 bc. (1) String input = "1+2";
 (2) CalculatorParser parser = Parboiled.createParser(CalculatorParser.class);
-(3) ParsingResult<?> result = ReportingParseRunner.run(parser.Expression(), input);
+(3) ParsingResult<?> result = new ReportingParseRunner(parser.Expression()).run(input);
 (4) String parseTreePrintOut = ParseTreeUtils.printNodeTree(result);
 (5) System.out.println(parseTreePrintOut);
 
