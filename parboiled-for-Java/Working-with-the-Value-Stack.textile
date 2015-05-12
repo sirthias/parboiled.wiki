@@ -1,4 +1,4 @@
-In any non-trivial parsing project your parser actions will want to create custom objects corresponding in some way to the structure of the parsed input test. _parboiled for Java_ gives you two tools to support you in the management of the custom objects created by your parser rules:
+In any non-trivial parsing project your parser actions will want to create custom objects corresponding in some way to the structure of the parsed input text. _parboiled for Java_ gives you two tools to support you in the management of the custom objects created by your parser rules:
 * The Value Stack (discussed here)
 * [[Action Variables]]
 
