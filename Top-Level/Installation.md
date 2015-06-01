@@ -22,7 +22,7 @@ For maven the respective snippet would look like this:
     <dependency>
       <groupId>org.parboiled</groupId>
       <artifactId>parboiled-java</artifactId>
-      <version>1.1.1</version>
+      <version>1.1.7</version>
     </dependency>
 
 
