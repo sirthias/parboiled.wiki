@@ -9,5 +9,6 @@ Projects reportedly using parboiled:
 * "Jtacl":https://listes.cru.fr/wiki/jtacl/, a tool to test access-lists and firewall rules in network equipments
 * "Handlebars.java":https://github.com/jknack/handlebars.java, Logic-less and semantic templates with Java
 * "Jtwig":https://github.com/lyncode/jtwig, a modern template engine designed for web development
+* "Neo4j":http://neo4j.com, a graph database uses Parboiled for the query language "Cypher":http://neo4j.com/docs/2.2.3/cypher-introduction.html
 
 Let me know if you'd like to include your project in or remove it from this page.
