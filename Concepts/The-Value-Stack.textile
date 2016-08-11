@@ -1,4 +1,4 @@
-During the rule execution phase your parser actions can make use of the "value stack" for organizing the construction of custom object like AST nodes. The value stack is a simple stack construct that serves as temporary storage for custom objects.
+During the rule execution phase your parser actions can make use of the "value stack" for organizing the construction of custom objects like AST nodes. The value stack is a simple stack construct that serves as temporary storage for custom objects.
 Generally a rule can alter the value stack in any way it pleases. It can create new values and push them onto the stack, it can consume existing values, turn them into new values and push these, and so on. The _parboiled_ parsing engine generally doesn't care about how your rules and parser actions work with the stack.
 
 There are two *important exceptions* though:
