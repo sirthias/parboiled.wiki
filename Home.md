@@ -16,8 +16,3 @@ The latest released version is **1.1.8**.
 ### Downloads
 
 _parboiled_ artifacts are available from [Maven Central](http://repo1.maven.org/maven2/org/parboiled/).
-
-
-### Support, Feedback, General Discussion
-
-Please use the _parboiled_ mailing list and forum at [users.parboiled.org](http://users.parboiled.org) !
