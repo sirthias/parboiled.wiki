@@ -7,13 +7,13 @@ Consider the following rule example, which is part of the "pegdown Markdown pars
 bc. Rule Verbatim() {
     StringVar text = new StringVar("");
     StringVar temp = new StringVar("");
-        return Sequence(
-            OneOrMore(
-                ZeroOrMore(BlankLine(), temp.append("\n")),
-                NonblankIndentedLine(), text.append(temp.getAndSet(""), pop().getText())
-            ),
-            push(new VerbatimNode(text.get()))
-        );
+    return Sequence(
+        OneOrMore(
+            ZeroOrMore(BlankLine(), temp.append("\n")),
+            NonblankIndentedLine(), text.append(temp.getAndSet(""), pop().getText())
+        ),
+        push(new VerbatimNode(text.get()))
+    );
 }
 
 This rule parses a "verbatim" Markdown construct, which consists of one or more indented lines of text. The indented lines can be separated by completely blank lines, which should also be matched by the rule if they are followed by at least one more indented line. The job of the rule is to create an AST node object and initialize it with the matched text (without the line indentations).
