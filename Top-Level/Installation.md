@@ -22,7 +22,7 @@ For maven the respective snippet would look like this:
     <dependency>
       <groupId>org.parboiled</groupId>
       <artifactId>parboiled-java</artifactId>
-      <version>1.1.8</version>
+      <version>1.4.1</version>
     </dependency>
 
 
@@ -31,4 +31,6 @@ For maven the respective snippet would look like this:
 _parboiled for Scala_ only depends on `parboiled-core`.
 For SBT the respective snippets look like this:
 
-    libraryDependencies += "org.parboiled" %% "parboiled-scala" % "1.1.8"
+    libraryDependencies += "org.parboiled" %% "parboiled-scala" % "1.4.1"
+
+Note that Scala 3 is not supported.
