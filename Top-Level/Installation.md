@@ -32,5 +32,3 @@ _parboiled for Scala_ only depends on `parboiled-core`.
 For SBT the respective snippets look like this:
 
     libraryDependencies += "org.parboiled" %% "parboiled-scala" % "1.4.1"
-
-Note that Scala 3 is not supported.
